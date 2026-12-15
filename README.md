@@ -60,23 +60,11 @@ Visual gesture charts included in the `assets/` folder:
 ├── .gitignore
 └── README.md
 
-## ⚙️ 𝐈𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐭𝐢𝐨𝐧
-
-### 𝐒𝐭𝐞𝐩 𝟏: 𝐂𝐥𝐨𝐧𝐞 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲
-git clone [https://github.com/zunairashahzadi/5th-ML-sign-language-word-recognition.git](https://github.com/zunairashahzadi/5th-ML-sign-language-word-recognition.git)
-cd 5th-ML-sign-language-word-recognition
-
-### 𝐒𝐭𝐞𝐩 𝟐: 𝐈𝐧𝐬𝐭𝐚𝐥𝐥 𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐢𝐞𝐬
-pip install opencv-python mediapipe pillow pyttsx3 numpy
-
----
-
 ## ▶️ 𝐇𝐨𝐰 𝐓𝐨 𝐑𝐮𝐧
 
 * **Open Project:** Open the repository folder in **VS Code** (or your preferred code editor).
 * **Activate Environment:** Activate your Python virtual environment if applicable.
-* **Run Script:** Navigate to the project folder (such as `sign lan project/`) and run:
-  python live.py
+* **Run Script:** Navigate to the project folder (such as `sign lan project/`) and run `python live.py`.
 * **Use Application:** Allow camera access, show hand gestures in front of the webcam, form sentences, and use the speak option to hear the output.
 
 ---
@@ -112,3 +100,4 @@ pip install opencv-python mediapipe pillow pyttsx3 numpy
 * **Group Project:** **3 Members** (5th Semester BSCS)
 * **Maintainer / Author:** **Zunaira Shahzadi**
 * **GitHub:** [zunairashahzadi](https://github.com/zunairashahzadi)
+
